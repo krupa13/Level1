@@ -1,0 +1,13 @@
+{
+  "model": "open-model",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is JSON?"
+    },
+    {
+      "role": "assistent",
+      "content": "A text format for dicts and lists."
+    }
+  ]
+}
