@@ -6,8 +6,9 @@ readme = "README.md"
 authors = [
     { name = "Krupa Nandh", email = "kruparaomui@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
+    "anthropic",
     "ipykernel>=7.4.0",
     "python-dotenv>=1.2.4",
 ]
